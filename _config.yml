@@ -5,7 +5,7 @@
 # Site
 title: Hexo
 subtitle: ''
-description: ''
+description: 'TTTzyu'
 keywords:
 author: John Doe
 language: en
@@ -96,7 +96,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: hexo-theme-nexmoe
+theme: hexo-theme-volantis
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
